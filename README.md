@@ -14,3 +14,5 @@ CRM, database, SMTP configuration and keys are not included. The adapter
 receives its catalog, validation, database, email and submission callbacks
 from the private application. This is source transparency, not a standalone
 installable copy of the hosted service.
+
+[![mcptry](https://mcptry.com/badge/de.hochclean/booking)](https://mcptry.com/servers/de.hochclean/booking)
